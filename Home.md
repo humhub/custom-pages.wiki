@@ -1,1 +1,1 @@
-Welcome to the humhub-modules-custom-pages wiki!
+# Welcome to the humhub-modules-custom-pages wiki!
